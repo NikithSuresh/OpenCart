@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OpenCartSyncSuite" parallel="tests" thread-count="2">
+    <test name="ScenarioA">
+        <classes>
+            <class name="tests.ScenarioA"/>
+        </classes>
+    </test>
+
+    <test name="ScenarioB">
+        <classes>
+            <class name="tests.ScenarioB"/>
+        </classes>
+    </test>
+</suite>
